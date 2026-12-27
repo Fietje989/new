@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "fakeitem",
+  "version": "${version}",
+  "name": "FakeItem",
+  "description": "Adds /fakeitem to place a local ghost/fake item into an empty inventory slot that cannot be placed, dropped, eaten, or used to deal damage.",
+  "authors": [
+    "de.fakeitem"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "de.fakeitem.FakeItemClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "fakeitem.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=26.2"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "de.fakeitem.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "HandItemMixin",
+    "SlotMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
